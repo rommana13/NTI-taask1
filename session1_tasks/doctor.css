@@ -1,0 +1,38 @@
+/* Doctor appointment page */
+body {
+    background-color: #202020;
+    color: black;
+}
+
+.page {
+    background-color: white;
+    width: 100%;
+    height: 100vh;
+    display: block;
+}
+
+.table {
+    width: 100%;
+    height: 100%;
+}
+
+.doc {
+    width: 50%;
+}
+
+.form1 {
+    width: 50%;
+    background-color: white;
+}
+
+.form1 h1 {
+    color: black;
+}
+
+.fotable {
+    width: 100%;
+}
+
+.fotable td {
+    color: black;
+}

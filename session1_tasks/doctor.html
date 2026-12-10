@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor Appointment Form</title>
+    <link rel="stylesheet" href="doctor.css">
+</head>
+<body>
+
+    <div class="page">
+    <table class="table">
+     <tr>
+
+    <td class="doc">
+        <img src="doctor.jpg" alt="Doctor picture" width="430" height="600">
+        </td>
+
+        <td class="form1">
+        <h1>Doctor Appointment Form</h1>
+        <hr>
+        <form>
+        <table class="fotable">
+        <tr>
+        <td>Appointment Date</td>
+        <td><input type="date"></td>
+        </tr>
+
+        <tr>
+        <td>Appointment Time</td>
+        <td><input type="time"></td>
+        </tr>
+        
+        <tr>
+        <td>Name</td>
+            <td>
+                <input type="text" placeholder="First">
+                <input type="text" placeholder="Last">
+            </td>
+         </tr>
+
+            <tr>
+        <td>Gender</td>
+        <td>
+        Male <input type="radio" name="gender">
+        Female <input type="radio" name="gender">
+            </td>
+            </tr>
+
+            <tr>
+                <td>Phone</td>
+                <td><input type="text" placeholder="####"></td>
+                </tr>
+                <tr>
+                <td>Address</td>
+                <td>
+                <input type="text" placeholder="city">
+                <input type="text" placeholder="state">
+                </td>
+            </tr>
+
+                    <tr>
+                    <td>Your Query</td>
+                    <td><textarea rows="4" cols="35"></textarea></td>
+                            </tr>
+
+                            <tr>
+                    <td>Appointment Type</td>
+                        <td>
+                            Select which appointment type(s) you require<br>
+                            <input type="checkbox"> Cervix checkup<br>
+                            <input type="checkbox"> Heart checkup<br>
+                            <input type="checkbox"> Eye check-up<br>
+                            <input type="checkbox"> Hearing Test<br><br>
+                            <input type="submit" value="Send">
+                        </td>
+                            </tr>
+
+            </table>
+            </form>
+            </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
